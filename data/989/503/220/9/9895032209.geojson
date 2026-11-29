@@ -9,6 +9,18 @@
     "geom:bbox":"-62.66336,17.2659,-62.66336,17.2659",
     "geom:latitude":17.2659,
     "geom:longitude":-62.66336,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Grape Tree Bottom",
+    "gn:country_code":"KN",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11885108,
+    "gn:latitude":17.2659,
+    "gn:longitude":-62.66336,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Grape Tree Bottom",
+    "gn:timezone":"America/St_Kitts",
     "iso:country":"KN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673121 (Saint George Basseterre), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11885108: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11885108"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895032209,
-    "wof:lastmodified":1795735224,
+    "wof:lastmodified":1795932776,
     "wof:name":"Grape Tree Bottom",
     "wof:parent_id":85673121,
     "wof:placetype":"locality",

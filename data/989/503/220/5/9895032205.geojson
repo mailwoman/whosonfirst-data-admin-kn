@@ -9,6 +9,18 @@
     "geom:bbox":"-62.60399,17.11735,-62.60399,17.11735",
     "geom:latitude":17.11735,
     "geom:longitude":-62.60399,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Low Ground Settlement",
+    "gn:country_code":"KN",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3575310,
+    "gn:latitude":17.11735,
+    "gn:longitude":-62.60399,
+    "gn:modification_date":"2018-06-08",
+    "gn:name":"Low Ground Settlement",
+    "gn:timezone":"America/St_Kitts",
     "iso:country":"KN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673139 (Saint John Figtree), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3575310: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3575310"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895032205,
-    "wof:lastmodified":1795735224,
+    "wof:lastmodified":1795932776,
     "wof:name":"Low Ground Settlement",
     "wof:parent_id":85673139,
     "wof:placetype":"locality",

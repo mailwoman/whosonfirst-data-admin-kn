@@ -9,6 +9,18 @@
     "geom:bbox":"-62.70547,17.28855,-62.70547,17.28855",
     "geom:latitude":17.28855,
     "geom:longitude":-62.70547,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Bird Rock",
+    "gn:country_code":"KN",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11885107,
+    "gn:latitude":17.28855,
+    "gn:longitude":-62.70547,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Bird Rock",
+    "gn:timezone":"America/St_Kitts",
     "iso:country":"KN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673121 (Saint George Basseterre), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11885107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11885107"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090357,
-    "wof:lastmodified":1795746203,
+    "wof:lastmodified":1795932776,
     "wof:name":"Bird Rock",
     "wof:parent_id":85673121,
     "wof:placetype":"locality",
